@@ -1,0 +1,41 @@
+{
+  "item.create_radar_mobile_radars.mobile_radar_tablet": "Планшет с радаром",
+"item.create_radar_mobile_radars.mobile_radar_tablet.tooltip_bound": "Привязан к магистрали: (%s, %s, %s)",
+"item.create_radar_mobile_radars.mobile_radar_tablet.tooltip_unbound": "Спарьте предмет с магистралью радарной сети.",
+"item.create_radar_mobile_radars.mobile_radar_tablet.tooltip_help": "Магистраль: ПКМ по блоку • HUD: ПКМ по воздуху • Shift+ПКМ: снять привязку",
+
+"item.create_radar_mobile_radars.radar_goggles": "Радарные очки",
+"item.create_radar_mobile_radars.radar_goggles.tooltip_bound": "Привязаны к магистрали: (%s, %s, %s)",
+"item.create_radar_mobile_radars.radar_goggles.tooltip_unbound": "Спарьте очки с магистралью радарной сети.",
+"item.create_radar_mobile_radars.radar_goggles.tooltip_help": "Магистраль: ПКМ по блоку • Оптика: ПКМ • Сложить: Shift+ПКМ • G: режим наведения • ЛКМ по цели • Z: зум • Снять привязку: Shift+ПКМ (в сложенном виде)",
+
+"item.create_radar_mobile_radars.radar_goggles.tooltip_deployed": "Оптика развёрнута",
+"item.create_radar_mobile_radars.radar_goggles.tooltip_stowed": "Оптика сложена",
+
+"create_radar_mobile_radars.message.tablet_bound": "Планшет спарен с магистралью сети.",
+"create_radar_mobile_radars.message.goggles_bound": "Очки спарены с магистралью сети.",
+"create_radar_mobile_radars.message.binding_cleared": "Привязка к магистрали снята.",
+"create_radar_mobile_radars.message.tablet_bind_filter_first": "Сначала кликните правой кнопкой по блоку магистрали сети.",
+"create_radar_mobile_radars.message.goggles_deployed": "Радарная оптика развёрнута.",
+"create_radar_mobile_radars.message.goggles_stowed": "Радарная оптика сложена.",
+
+"create_radar_mobile_radars.screen.portable_radar.title": "Портативный радарный экран",
+"create_radar_mobile_radars.screen.portable_radar.loading": "Приём данных…",
+"create_radar_mobile_radars.screen.portable_radar.out_of_range": "Вне радиуса — офлайн.",
+
+"create_radar_mobile_radars.overlay.radar_vision_header": "РАДАР • %1$s • Наведение: %2$s • %3$s",
+"create_radar_mobile_radars.overlay.radar_goggles_controls": "G: режим наведения • Shift+ПКМ: сложить оптику • ПКМ: снять цель",
+"create_radar_mobile_radars.overlay.aim_mode_switched": "Режим наведения: %s",
+"create_radar_mobile_radars.overlay.hover_info": "%1$s — %2$s",
+"create_radar_mobile_radars.overlay.lock_acquired": "Цель захвачена",
+"create_radar_mobile_radars.overlay.cooldown_blocked": "Синхронизация оптики…",
+
+"create_radar_mobile_radars.aim_mode.manual": "Ручной",
+"create_radar_mobile_radars.aim_mode.snap": "Захват",
+"create_radar_mobile_radars.aim_mode.assist": "Помощь",
+
+"key.categories.create_radar_mobile_radars": "Create Radar: Mobile Radars",
+"key.create_radar_mobile_radars.radar_mode_cycle": "Переключение режима наведения радара",
+"key.create_radar_mobile_radars.radar_zoom": "Зум радарной оптики"
+
+}
