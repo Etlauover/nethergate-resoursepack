@@ -1,0 +1,23 @@
+{
+ "block.create_abyss.abyss_ceiling": "Потолок бездны",
+"block.create_abyss.deepslate_geothermal_vent": "Глубинный геотермальный источник",
+"block.create_abyss.foam_rock_geothermal_vent": "Геотермальный источник пенного камня",
+"block.create_abyss.burning_sand": "Горящий песок",
+"block.create_abyss.burning_wood": "Горящее дерево",
+"block.create_abyss.geothermal_vent": "Геотермальный источник",
+"block.create_abyss.magma": "Поток магмы",
+"entity.create_abyss.magmatic_snail": "Магматическая улитка",
+"entity.create_abyss.isopod": "Гигантский изопод",
+"entity.create_abyss.abyssal_cuttlefish": "Каракатица бездны",
+"entity.create_abyss.pelican_eel": "Пеликановый угорь",
+"entity.create_abyss.segment_hitbox": "Сегмент существа",
+"item.create_abyss.magmatic_snail_spawn_egg": "Яйцо призыва магматической улитки",
+"item.create_abyss.isopod_spawn_egg": "Яйцо призыва гигантского изопода",
+"item.create_abyss.abyssal_cuttlefish_spawn_egg": "Яйцо призыва каракатицы бездны",
+"item.create_abyss.pelican_eel_spawn_egg": "Яйцо призыва пеликанового угоря",
+"jukebox_song.create_abyss.seafoam": "Caner Crebes - Seafoam",
+"create_abyss.command.queue_terrain_lianas": "Запланировано %s подводных лиан на местности в радиусе %s",
+"create_abyss.command.no_liana_ground": "Поблизости нет твёрдой земли для лиан.",
+"jukebox_song.create_abyss.snells_window": "Caner Crebes - Snell's Window"
+
+}
